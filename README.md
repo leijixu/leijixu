@@ -14,11 +14,12 @@
   <a href="mailto:leijixu149749@gmail.com"><img src="https://img.shields.io/badge/Email-leijixu149749%40gmail.com-8B5CF6?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
+<!-- 图标名之间用 %2C（逗号的编码）分隔：<picture> 的 srcset 会把普通逗号当成分隔符，导致只显示第一个图标 -->
 <p align="center">
   <a href="https://skillicons.dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,fastapi,mysql,sqlite,vue,pinia,vite,js,html,css,docker,git,github,vscode&theme=dark" />
-      <img src="https://skillicons.dev/icons?i=py,fastapi,mysql,sqlite,vue,pinia,vite,js,html,css,docker,git,github,vscode&theme=light" alt="Python, FastAPI, MySQL, SQLite, Vue, Pinia, Vite, JavaScript, HTML, CSS, Docker, Git, GitHub, VS Code" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cfastapi%2Cmysql%2Csqlite%2Cvue%2Cpinia%2Cvite%2Cjs%2Chtml%2Ccss%2Cdocker%2Cgit%2Cgithub%2Cvscode&theme=dark" />
+      <img src="https://skillicons.dev/icons?i=py%2Cfastapi%2Cmysql%2Csqlite%2Cvue%2Cpinia%2Cvite%2Cjs%2Chtml%2Ccss%2Cdocker%2Cgit%2Cgithub%2Cvscode&theme=light" alt="Python, FastAPI, MySQL, SQLite, Vue, Pinia, Vite, JavaScript, HTML, CSS, Docker, Git, GitHub, VS Code" />
     </picture>
   </a>
 </p>

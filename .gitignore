@@ -1,0 +1,3 @@
+# 本地预览用，不推送到 GitHub
+preview/
+__pycache__/
